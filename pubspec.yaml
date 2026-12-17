@@ -40,6 +40,14 @@ dependencies:
   responsive_framework: ^1.5.1
   intl: ^0.20.2
   flutter_animate: ^4.5.2
+  camera: ^0.11.0+2
+  image_picker: ^1.1.2
+  shared_preferences: ^2.3.3
+  path_provider: ^2.1.5
+  path: ^1.9.0
+  image: ^4.5.2
+  google_mlkit_face_detection: ^0.14.0
+  tflite_flutter: ^0.12.1
 
 dev_dependencies:
   flutter_test:
@@ -69,7 +77,9 @@ flutter:
 
   # To add assets to your application, add an assets section, like this:
   assets:
+    - assets/images/
     - assets/images/vector/
+    - assets/models/
 
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images
@@ -85,7 +95,17 @@ flutter:
   fonts:
     - family: MediaSans
       fonts:
+        - asset: assets/fonts/media_sans/mediasans-light-TRIAL-BF63c754772d84c.otf
+          weight: 300
         - asset: assets/fonts/media_sans/mediasans-regular-TRIAL-BF63c75479e5ff3.otf
+          weight: 400
+        - asset: assets/fonts/media_sans/mediasans-bold-TRIAL-BF63c7546b153ef.otf
+          weight: 700
+        - asset: assets/fonts/media_sans/mediasans-black-TRIAL-BF63c7546b0dca7.otf
+          weight: 900
+    - family: Ribeye
+      fonts:
+        - asset: assets/fonts/ribeye/Ribeye-Regular.ttf
   #
   # For details regarding fonts from package dependencies,
   # see https://flutter.dev/to/font-from-package

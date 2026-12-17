@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#D4FF58" stop-opacity="0.26"/>
+      <stop offset="0.5" stop-color="#A3E635" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#65A30D" stop-opacity="0.20"/>
+    </linearGradient>
+    <linearGradient id="r" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111111"/>
+      <stop offset="0.5" stop-color="#2D4A0A"/>
+      <stop offset="1" stop-color="#4D7C0F"/>
+    </linearGradient>
+  </defs>
+
+  <!-- White Background -->
+  <rect width="1024" height="1024" fill="#FFFFFF"/>
+
+  <!-- Scanner Corner Brackets -->
+  <path d="M252 364V322Q252 252 322 252H364M660 252H702Q772 252 772 322V364M772 660V702Q772 772 702 772H660M364 772H322Q252 772 252 702V660" fill="none" stroke="#111111" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Face Contour Fill & Crisp Outline -->
+  <path d="M512 312C602 312 662 372 662 466V536C662 576 650 610 626 640L564 704Q542 724 512 724Q482 724 460 704L398 640C374 610 362 576 362 536V466C362 372 422 312 512 312Z" fill="url(#g)"/>
+  <path d="M512 312C602 312 662 372 662 466V536C662 576 650 610 626 640L564 704Q542 724 512 724Q482 724 460 704L398 640C374 610 362 576 362 536V466C362 372 422 312 512 312Z" fill="none" stroke="url(#r)" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Facial Landmark Mesh -->
+  <g stroke="#3F6212" stroke-opacity="0.34" stroke-width="3.5" stroke-linecap="round">
+    <path d="M512 362L420 460"/>
+    <path d="M512 362L604 460"/>
+    <path d="M420 460L448 500"/>
+    <path d="M604 460L576 500"/>
+    <path d="M448 500L512 576"/>
+    <path d="M576 500L512 576"/>
+    <path d="M448 500L400 564"/>
+    <path d="M576 500L624 564"/>
+    <path d="M400 564L456 628"/>
+    <path d="M624 564L568 628"/>
+    <path d="M512 576L456 628"/>
+    <path d="M512 576L568 628"/>
+    <path d="M456 628L512 682"/>
+    <path d="M568 628L512 682"/>
+    <path d="M420 460L400 564"/>
+    <path d="M604 460L624 564"/>
+  </g>
+
+  <!-- Eyes -->
+  <path d="M422 500Q448 476 474 500M550 500Q576 476 602 500" fill="none" stroke="#111111" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Smile -->
+  <path d="M456 628Q512 676 568 628" fill="none" stroke="#4D7C0F" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Landmark Nodes -->
+  <circle cx="512" cy="362" r="15" fill="#65A30D" fill-opacity="0.22"/>
+  <circle cx="512" cy="362" r="7.5" fill="#111111"/>
+
+  <circle cx="420" cy="460" r="15" fill="#65A30D" fill-opacity="0.22"/>
+  <circle cx="420" cy="460" r="7.5" fill="#4D7C0F"/>
+
+  <circle cx="604" cy="460" r="15" fill="#65A30D" fill-opacity="0.22"/>
+  <circle cx="604" cy="460" r="7.5" fill="#4D7C0F"/>
+
+  <circle cx="448" cy="508" r="15" fill="#65A30D" fill-opacity="0.22"/>
+  <circle cx="448" cy="508" r="7.5" fill="#4D7C0F"/>
+
+  <circle cx="576" cy="508" r="15" fill="#65A30D" fill-opacity="0.22"/>
+  <circle cx="576" cy="508" r="7.5" fill="#4D7C0F"/>
+
+  <circle cx="512" cy="576" r="15" fill="#65A30D" fill-opacity="0.22"/>
+  <circle cx="512" cy="576" r="7.5" fill="#111111"/>
+
+  <circle cx="400" cy="564" r="15" fill="#65A30D" fill-opacity="0.22"/>
+  <circle cx="400" cy="564" r="7.5" fill="#4D7C0F"/>
+
+  <circle cx="624" cy="564" r="15" fill="#65A30D" fill-opacity="0.22"/>
+  <circle cx="624" cy="564" r="7.5" fill="#4D7C0F"/>
+
+  <circle cx="456" cy="628" r="15" fill="#65A30D" fill-opacity="0.22"/>
+  <circle cx="456" cy="628" r="7.5" fill="#4D7C0F"/>
+
+  <circle cx="568" cy="628" r="15" fill="#65A30D" fill-opacity="0.22"/>
+  <circle cx="568" cy="628" r="7.5" fill="#4D7C0F"/>
+
+  <circle cx="512" cy="682" r="15" fill="#65A30D" fill-opacity="0.22"/>
+  <circle cx="512" cy="682" r="7.5" fill="#111111"/>
+</svg>

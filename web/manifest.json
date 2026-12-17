@@ -1,6 +1,6 @@
 {
-    "name": "emotional_face_classification",
-    "short_name": "emotional_face_classification",
+    "name": "Emotion Classification",
+    "short_name": "Emotion Classification",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
